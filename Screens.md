@@ -1,4 +1,3 @@
-Intro Screen
-
-Name Screen
-Ask Question Screen
+* Intro Screen
+* Name Screen
+* Ask Question Screen
